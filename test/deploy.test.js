@@ -96,7 +96,7 @@ test("the unit sets the expected service settings", () => {
   }
 });
 
-test("the env example names exactly the four variables, all empty", () => {
+test("the env example names exactly the configuration variables, all empty", () => {
   const lines = envExample
     .split("\n")
     .map((line) => line.trim())
@@ -104,6 +104,8 @@ test("the env example names exactly the four variables, all empty", () => {
     .sort();
   assert.deepStrictEqual(lines, [
     "BST_RULES_URL=",
+    "BST_STOREFRONT_EXAMPLES=",
+    "BST_STOREFRONT_TEAM_ID=",
     "SLACK_APP_TOKEN=",
     "SLACK_BOT_TOKEN=",
     "SLACK_CHANNEL_ID=",

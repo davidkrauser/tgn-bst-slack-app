@@ -1,14 +1,15 @@
 # BST Slack app
 
-A Slack app for our buy/sell/trade (BST) channel. It may pick up more features over
-time, but right now it does one job: a helper bot that makes sure listings follow
-our posting rules.
+BST Reply Bot helps members follow the posting rules in the buy/sell/trade channel.
+In workspaces with the storefront enabled, open **BST Reply Bot → Home** to browse
+sample listings. Home opens on **For sale**. Use the menus to see wanted items,
+trades or a category, and choose **View listing** for details.
 
 When someone posts a listing that's missing something, like a price or a location,
 the bot leaves a short, friendly reply in the post's thread saying what's missing.
 When the post is fixed, the bot tidies up after itself.
 
-For now, that's all the app does. The bot **only gives advice**: it can't delete
+The posting reminders are advisory: it can't delete
 members' posts or ban anyone, and it only acts in the one channel it's set up for.
 
 If a new feature ever needs the app to see or do more than what's described here,

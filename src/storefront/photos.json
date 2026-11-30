@@ -1,0 +1,362 @@
+{
+  "square": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DW-5000.jpg/500px-DW-5000.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff2%2FDW-5000.jpg%2F500px-DW-5000.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DW-5000.jpg",
+    "author": "Stollenbaeck",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "DW-5000"
+  },
+  "field": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hamilton_Khaki_Field_Mechanical_39.jpg/500px-Hamilton_Khaki_Field_Mechanical_39.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4a%2FHamilton_Khaki_Field_Mechanical_39.jpg%2F500px-Hamilton_Khaki_Field_Mechanical_39.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamilton_Khaki_Field_Mechanical_39.jpg",
+    "author": "Giordano Tonelli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Hamilton Khaki Field Mechanical 39"
+  },
+  "turtle": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Modern_Monday_seiko_turtle_divewatch_srp.jpg/500px-Modern_Monday_seiko_turtle_divewatch_srp.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FModern_Monday_seiko_turtle_divewatch_srp.jpg%2F500px-Modern_Monday_seiko_turtle_divewatch_srp.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Monday_seiko_turtle_divewatch_srp.jpg",
+    "author": "gabihil",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "alt": "Modern Monday seiko turtle divewatch srp"
+  },
+  "case": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pelican_case_1514._%2827149856935%29.jpg/500px-Pelican_case_1514._%2827149856935%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F71%2FPelican_case_1514._%252827149856935%2529.jpg%2F500px-Pelican_case_1514._%252827149856935%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pelican_case_1514._(27149856935).jpg",
+    "author": "MIKI Yoshihito from Sapporo City, Hokkaido, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Pelican case 1514. (27149856935)"
+  },
+  "promaster": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/PromasterDiverII.jpg/500px-PromasterDiverII.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7c%2FPromasterDiverII.jpg%2F500px-PromasterDiverII.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PromasterDiverII.jpg",
+    "author": "עמית לונן",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "PromasterDiverII"
+  },
+  "nato": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Qimei_watch_on_Zulu_strap.jpg/500px-Qimei_watch_on_Zulu_strap.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FQimei_watch_on_Zulu_strap.jpg%2F500px-Qimei_watch_on_Zulu_strap.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Qimei_watch_on_Zulu_strap.jpg",
+    "author": "Francis Flinch",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Qimei watch on Zulu strap"
+  },
+  "diver": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Seiko_Prospex_SPB143J1.png/500px-Seiko_Prospex_SPB143J1.png",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcf%2FSeiko_Prospex_SPB143J1.png%2F500px-Seiko_Prospex_SPB143J1.png&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seiko_Prospex_SPB143J1.png",
+    "author": "Deerpeter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Seiko Prospex SPB143J1"
+  },
+  "jubilee": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Seiko_SKX007k.jpg/500px-Seiko_SKX007k.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F66%2FSeiko_SKX007k.jpg%2F500px-Seiko_SKX007k.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seiko_SKX007k.jpg",
+    "author": "Tyisnttheanswer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Seiko SKX007k"
+  },
+  "mesh": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stainless_steel_shark_mesh_bracelet.jpg/500px-Stainless_steel_shark_mesh_bracelet.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FStainless_steel_shark_mesh_bracelet.jpg%2F500px-Stainless_steel_shark_mesh_bracelet.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stainless_steel_shark_mesh_bracelet.jpg",
+    "author": "Cohiba Jack",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Stainless steel shark mesh bracelet"
+  },
+  "apple-ultra": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Apple_Watch_Ultra_-_2.jpg/500px-Apple_Watch_Ultra_-_2.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F91%2FApple_Watch_Ultra_-_2.jpg%2F500px-Apple_Watch_Ultra_-_2.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Ultra_-_2.jpg",
+    "author": "KKPCW（Kyu3）",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Apple Watch Ultra"
+  },
+  "aerospace": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Breitling_Aerospace_Avantage_%28cropped%29.jpg/500px-Breitling_Aerospace_Avantage_%28cropped%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9d%2FBreitling_Aerospace_Avantage_%2528cropped%2529.jpg%2F500px-Breitling_Aerospace_Avantage_%2528cropped%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Breitling_Aerospace_Avantage_(cropped).jpg",
+    "author": "AKS.9955",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Breitling Aerospace Avantage"
+  },
+  "avenger": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Breitling_Avenger_II_Seawolf_%28Stocksnap%29.jpg/500px-Breitling_Avenger_II_Seawolf_%28Stocksnap%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FBreitling_Avenger_II_Seawolf_%2528Stocksnap%2529.jpg%2F500px-Breitling_Avenger_II_Seawolf_%2528Stocksnap%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Breitling_Avenger_II_Seawolf_(Stocksnap).jpg",
+    "author": "Frank Park",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Breitling Avenger II Seawolf"
+  },
+  "superocean": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Breitling_Superocean_01.jpg/500px-Breitling_Superocean_01.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff6%2FBreitling_Superocean_01.jpg%2F500px-Breitling_Superocean_01.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Breitling_Superocean_01.jpg",
+    "author": "Zenith El Primero",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Breitling Superocean"
+  },
+  "garmin-fenix": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Garmin_Fenix_6x_Pro_Solar.jpg/500px-Garmin_Fenix_6x_Pro_Solar.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F00%2FGarmin_Fenix_6x_Pro_Solar.jpg%2F500px-Garmin_Fenix_6x_Pro_Solar.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Garmin_Fenix_6x_Pro_Solar.jpg",
+    "author": "Crishazzard",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Garmin fēnix 6X Pro Solar"
+  },
+  "garmin-instinct": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Garmin_Instinct_2s.jpg/500px-Garmin_Instinct_2s.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F95%2FGarmin_Instinct_2s.jpg%2F500px-Garmin_Instinct_2s.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Garmin_Instinct_2s.jpg",
+    "author": "Lomrjyo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Garmin Instinct 2S"
+  },
+  "grand-seiko": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Grand_Seiko_Automatic_Hi-Beat.jpg/500px-Grand_Seiko_Automatic_Hi-Beat.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FGrand_Seiko_Automatic_Hi-Beat.jpg%2F500px-Grand_Seiko_Automatic_Hi-Beat.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Seiko_Automatic_Hi-Beat.jpg",
+    "author": "Dnalor 01",
+    "license": "CC BY-SA 3.0 at",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "alt": "Grand Seiko automatic Hi-Beat"
+  },
+  "iwc-pilot": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/IWC_Big_Pilot_St_Exupery_Edition_%28cropped%29.jpg/500px-IWC_Big_Pilot_St_Exupery_Edition_%28cropped%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FIWC_Big_Pilot_St_Exupery_Edition_%2528cropped%2529.jpg%2F500px-IWC_Big_Pilot_St_Exupery_Edition_%2528cropped%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IWC_Big_Pilot_St_Exupery_Edition_(cropped).jpg",
+    "author": "Ferengi, Pittigrilli and NearEMPTiness",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "IWC Big Pilot Saint Exupéry Edition"
+  },
+  "leather": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pilot_watch_on_a_bund_strap.jpg/500px-Pilot_watch_on_a_bund_strap.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FPilot_watch_on_a_bund_strap.jpg%2F500px-Pilot_watch_on_a_bund_strap.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pilot_watch_on_a_bund_strap.jpg",
+    "author": "AfterMinute",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Leather bund strap on a pilot watch"
+  },
+  "hydroconquest": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Longines_HydroConquest_Automatic_Blue.jpg/500px-Longines_HydroConquest_Automatic_Blue.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2c%2FLongines_HydroConquest_Automatic_Blue.jpg%2F500px-Longines_HydroConquest_Automatic_Blue.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Longines_HydroConquest_Automatic_Blue.jpg",
+    "author": "I khushi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Longines HydroConquest Automatic"
+  },
+  "tangente": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Nomos_Glash%C3%BCtte_Tangente_neomatik_41_Update.jpg/500px-Nomos_Glash%C3%BCtte_Tangente_neomatik_41_Update.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F29%2FNomos_Glash%25C3%25BCtte_Tangente_neomatik_41_Update.jpg%2F500px-Nomos_Glash%25C3%25BCtte_Tangente_neomatik_41_Update.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nomos_Glash%C3%BCtte_Tangente_neomatik_41_Update.jpg",
+    "author": "Berlinerblau",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Nomos Tangente neomatik 41 Update"
+  },
+  "seamaster": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Omega_Seamaster_300_militare.jpg/500px-Omega_Seamaster_300_militare.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FOmega_Seamaster_300_militare.jpg%2F500px-Omega_Seamaster_300_militare.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omega_Seamaster_300_militare.jpg",
+    "author": "Clyde94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Omega Seamaster 300"
+  },
+  "speedmaster": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Vintage_Omega_Speedmaster_%22Pre-moon%22.jpg/500px-Vintage_Omega_Speedmaster_%22Pre-moon%22.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FVintage_Omega_Speedmaster_%2522Pre-moon%2522.jpg%2F500px-Vintage_Omega_Speedmaster_%2522Pre-moon%2522.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vintage_Omega_Speedmaster_%22Pre-moon%22.jpg",
+    "author": "Shane Lin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Omega Speedmaster Professional"
+  },
+  "aquis": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Oris_Aquis_Depth_Gauge.jpeg/500px-Oris_Aquis_Depth_Gauge.jpeg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4f%2FOris_Aquis_Depth_Gauge.jpeg%2F500px-Oris_Aquis_Depth_Gauge.jpeg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oris_Aquis_Depth_Gauge.jpeg",
+    "author": "Rechteinhaber: Oris Fotograf: Olaf Köster",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "alt": "Oris Aquis Depth Gauge"
+  },
+  "luminor": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LUMINOR_%2830075754506%29.jpg/500px-LUMINOR_%2830075754506%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FLUMINOR_%252830075754506%2529.jpg%2F500px-LUMINOR_%252830075754506%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LUMINOR_(30075754506).jpg",
+    "author": "Daniel Zimmermann from Bayern, Deutschland (Germany)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Panerai Luminor"
+  },
+  "seadweller": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rolex_Sea_Dweller_16600.jpg/500px-Rolex_Sea_Dweller_16600.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FRolex_Sea_Dweller_16600.jpg%2F500px-Rolex_Sea_Dweller_16600.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rolex_Sea_Dweller_16600.jpg",
+    "author": "John Torcasio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Rolex Sea-Dweller 16600"
+  },
+  "submariner": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rolex-Submariner.jpg/500px-Rolex-Submariner.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcd%2FRolex-Submariner.jpg%2F500px-Rolex-Submariner.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rolex-Submariner.jpg",
+    "author": "FrankWilliams",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "alt": "Rolex Submariner"
+  },
+  "rubber": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Polyurethane_watch_strap_on_a_diving_watch.jpg/500px-Polyurethane_watch_strap_on_a_diving_watch.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7c%2FPolyurethane_watch_strap_on_a_diving_watch.jpg%2F500px-Polyurethane_watch_strap_on_a_diving_watch.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Polyurethane_watch_strap_on_a_diving_watch.jpg",
+    "author": "Francis Flinch",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Polyurethane strap on a dive watch"
+  },
+  "links": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Diver%E2%80%99s_watch_stainless_steel_bracelet_extension_deployment_clasp.JPG/500px-Diver%E2%80%99s_watch_stainless_steel_bracelet_extension_deployment_clasp.JPG",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7d%2FDiver%25E2%2580%2599s_watch_stainless_steel_bracelet_extension_deployment_clasp.JPG%2F500px-Diver%25E2%2580%2599s_watch_stainless_steel_bracelet_extension_deployment_clasp.JPG&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Diver%E2%80%99s_watch_stainless_steel_bracelet_extension_deployment_clasp.JPG",
+    "author": "Francis Flinch",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "alt": "Steel watch bracelet with its extension clasp open"
+  },
+  "seiko5": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Seiko_5_Sports_SNZH53K1.jpg/500px-Seiko_5_Sports_SNZH53K1.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff6%2FSeiko_5_Sports_SNZH53K1.jpg%2F500px-Seiko_5_Sports_SNZH53K1.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seiko_5_Sports_SNZH53K1.jpg",
+    "author": "Daniel Zimmermann",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Seiko 5 Sports SNZH53"
+  },
+  "marinemaster": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Seiko_SBDX001_Marinemaster.jpg/500px-Seiko_SBDX001_Marinemaster.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F39%2FSeiko_SBDX001_Marinemaster.jpg%2F500px-Seiko_SBDX001_Marinemaster.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seiko_SBDX001_Marinemaster.jpg",
+    "author": "Francis Flinch",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Seiko Marinemaster SBDX001"
+  },
+  "sinn-ezm": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Sinn_Modell_EZM3-0874.jpg/500px-Sinn_Modell_EZM3-0874.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F03%2FSinn_Modell_EZM3-0874.jpg%2F500px-Sinn_Modell_EZM3-0874.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinn_Modell_EZM3-0874.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Sinn EZM 3"
+  },
+  "aquaracer": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tag_heuer_aquaracer_alfowzan_%28cropped%29.jpg/500px-Tag_heuer_aquaracer_alfowzan_%28cropped%29.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FTag_heuer_aquaracer_alfowzan_%2528cropped%2529.jpg%2F500px-Tag_heuer_aquaracer_alfowzan_%2528cropped%2529.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tag_heuer_aquaracer_alfowzan_(cropped).jpg",
+    "author": "AbdullahAlfowzan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": "TAG Heuer Aquaracer"
+  },
+  "marlin": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/BwcMarlinNoSweep.jpg/500px-BwcMarlinNoSweep.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F53%2FBwcMarlinNoSweep.jpg%2F500px-BwcMarlinNoSweep.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BwcMarlinNoSweep.jpg",
+    "author": "Knut Ols",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "alt": "Timex Marlin"
+  },
+  "blackbay58": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tudor_Black_Bay_58_ref._M79018V%2C_primo_modello_di_casa_Tudor_interamente_in_oro.jpg/500px-Tudor_Black_Bay_58_ref._M79018V%2C_primo_modello_di_casa_Tudor_interamente_in_oro.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fca%2FTudor_Black_Bay_58_ref._M79018V%252C_primo_modello_di_casa_Tudor_interamente_in_oro.jpg%2F500px-Tudor_Black_Bay_58_ref._M79018V%252C_primo_modello_di_casa_Tudor_interamente_in_oro.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tudor_Black_Bay_58_ref._M79018V,_primo_modello_di_casa_Tudor_interamente_in_oro.jpg",
+    "author": "EMore98",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Tudor Black Bay Fifty-Eight in gold"
+  },
+  "blackbay": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tudor_Black_Bay_54_ref._m79000n-0001.jpg/500px-Tudor_Black_Bay_54_ref._m79000n-0001.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8d%2FTudor_Black_Bay_54_ref._m79000n-0001.jpg%2F500px-Tudor_Black_Bay_54_ref._m79000n-0001.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tudor_Black_Bay_54_ref._m79000n-0001.jpg",
+    "author": "EMore98",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Tudor Black Bay 54"
+  },
+  "pelagos": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tudor_Pelagos_for_Carolina_Watch_Club_Limited_Edition.jpg/500px-Tudor_Pelagos_for_Carolina_Watch_Club_Limited_Edition.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FTudor_Pelagos_for_Carolina_Watch_Club_Limited_Edition.jpg%2F500px-Tudor_Pelagos_for_Carolina_Watch_Club_Limited_Edition.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tudor_Pelagos_for_Carolina_Watch_Club_Limited_Edition.jpg",
+    "author": "OpaleHorse",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Tudor Pelagos"
+  },
+  "doxa-sub": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/SUB750T_Professional.jpg/500px-SUB750T_Professional.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe4%2FSUB750T_Professional.jpg%2F500px-SUB750T_Professional.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SUB750T_Professional.jpg",
+    "author": "DOXA at Dutch Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Doxa SUB 750T Professional"
+  },
+  "sinn-pilot": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sinn_Modell_356_Flieger_II.jpg/500px-Sinn_Modell_356_Flieger_II.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8f%2FSinn_Modell_356_Flieger_II.jpg%2F500px-Sinn_Modell_356_Flieger_II.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinn_Modell_356_Flieger_II.jpg",
+    "author": "Hans Koberger",
+    "license": "Attribution",
+    "licenseUrl": null,
+    "alt": "Sinn 356 Flieger II"
+  },
+  "marathon-field": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Gallet_desert_storm_1990.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff2%2FGallet_desert_storm_1990.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gallet_desert_storm_1990.jpg",
+    "author": "Time Maven at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "alt": "Gallet Desert Storm military watch"
+  },
+  "nomos-orion": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/NOMOS_Glash%C3%BCtte_Orion.jpg/500px-NOMOS_Glash%C3%BCtte_Orion.jpg",
+    "thumbnailUrl": "https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc7%2FNOMOS_Glash%25C3%25BCtte_Orion.jpg%2F500px-NOMOS_Glash%25C3%25BCtte_Orion.jpg&w=160&h=160&fit=cover&output=jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NOMOS_Glash%C3%BCtte_Orion.jpg",
+    "author": "Berlinerblau",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Nomos Orion"
+  }
+}

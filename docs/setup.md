@@ -38,10 +38,12 @@ bot does, see the [README](../README.md); for why it's built this way, see
    app manifest**.
 2. Pick your workspace and paste the contents of `manifest.json`.
 
-The manifest turns on Socket Mode, subscribes only to the `message.channels` event,
-asks for exactly the bot scopes `chat:write`, `channels:history` and
-`reactions:write`, and turns off the Home and Messages tabs. It asks for no user
-scopes.
+For the existing bot, select **BST Reply Bot → App Manifest** in Slack’s developer
+dashboard and apply this manifest to the test installation. It enables Home,
+interactivity and the `app_home_opened` event alongside `message.channels`.
+The three bot scopes remain `chat:write`, `channels:history` and `reactions:write`.
+Follow any workspace approval prompt Slack shows. Deploy the reviewed commit to
+the process already running the bot, then open **BST Reply Bot → Home**.
 
 ## 2. Generate the tokens
 
@@ -56,7 +58,7 @@ history you share.
 Then invite the bot to the one channel it should watch, and only that one (for
 example, `/invite @BST Reply Bot` in that channel). Copy the
 channel's id from the channel's details (it starts with `C`). The channel must be
-public: the manifest subscribes only to `message.channels`, so the bot sees nothing
+public: the channel-message subscription is `message.channels`, so the bot sees nothing
 in a private channel.
 
 ## 3. Configuration
@@ -69,6 +71,16 @@ Configuration is environment variables only. There is no config file in the repo
 | `SLACK_APP_TOKEN` | yes | The app-level token (`xapp-`) for Socket Mode. |
 | `SLACK_CHANNEL_ID` | yes | The id of the one channel the bot watches. |
 | `BST_RULES_URL` | no | The link for the word "rules" in replies, such as `https://example.com/rules`. |
+| `BST_STOREFRONT_TEAM_ID` | no | Workspace ID where members can open the storefront. Omit to run just the posting reminders. |
+| `BST_STOREFRONT_EXAMPLES` | no | Absolute path to approved catalog JSON readable by the service. Defaults to the 12 bundled fictional examples when omitted. |
+
+Place any extra examples outside the release directory. Each array entry has a
+short product `title`, `kind` (sale, want, trade), `category` (watch, strap, gear)
+and an optional `image` key from the bundled public reference photos. Sale items
+take one numeric `askingPrice` and an optional `currency` (USD or CAD).
+Wanted items can use a `priceBand`. Every member who opens Home in the
+configured workspace can see these examples. Restart after updating the file.
+
 
 Without `BST_RULES_URL`, "rules" in the reply is plain text. Set it to your
 channel's rules page so members can click through.

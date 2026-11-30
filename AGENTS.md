@@ -35,7 +35,7 @@ developer guide is `docs/development.md`.
   `src/`.
 - `LICENSE` — the Unlicense, which `package.json` declares.
 - `manifest.json` — the Slack app manifest, the source of truth for scopes and
-  events: `message.channels`, plus `chat:write`, `channels:history` and
+  events: `message.channels` and `app_home_opened`, plus `chat:write`, `channels:history` and
   `reactions:write`. Keep it in sync with the code.
 - `src/parse.js` — the pure parser. `parsePost` returns `null` for a non-listing,
   else `{ type, title, location, hasPrice, missing }`; also exports
@@ -45,7 +45,9 @@ developer guide is `docs/development.md`.
   no event logic, and the coverage gate excludes it. It also logs a failed start,
   or any uncaught error, as one `<what> failed: <code>` line and exits 1.
 - `src/config.js` — `readConfig(env)` and `missingLine`. Required: `SLACK_BOT_TOKEN`,
-  `SLACK_APP_TOKEN`, `SLACK_CHANNEL_ID`. Optional: `BST_RULES_URL`.
+  `SLACK_APP_TOKEN`, `SLACK_CHANNEL_ID`. Optional: `BST_RULES_URL`,
+  `BST_STOREFRONT_TEAM_ID`, `BST_STOREFRONT_EXAMPLES`.
+- `src/storefront/` — read-only sample catalog, Home layout and scoped callbacks.
 - `src/handlers.js` — `classifyEvent` (which events are acted on) and
   `createMessageHandler`. The handler nudges new posts and acts on edits.
 - `src/nudge.js` — `nudgeProblems`, `nudgeText`, `postNudge`, `fetchMessage`,
@@ -128,8 +130,8 @@ developer guide is `docs/development.md`.
 - **Nudges are capped.** A post gets at most 3 nudge attempts per process, new posts
   and edits alike, confirmed or not. After that a non-compliant edit adds no lamp and
   posts no reply (it may still look up the bot id and refetch the message). Cleanup is
-  unaffected. The per-post count and the cached bot user id are the only in-memory
-  state, and both reset on restart. The bot writes nothing to disk.
+  unaffected. The per-post count and the cached bot user id are the posting handler’s only in-memory
+  state, and both reset on restart. Home queues updates only while they are in flight. The bot writes nothing to disk.
 - **Logs carry codes only.** Slack-call failures, a failed start and uncaught errors
   are logged as `<what> failed: <error code>`; an uncaught error with no code logs its
   error name (when it is a plain identifier) in place of the code, never its message.

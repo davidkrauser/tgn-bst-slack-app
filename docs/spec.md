@@ -20,6 +20,7 @@ removes its replies and the lamp.
 
 In scope:
 
+- an opt-in storefront Home tab with a read-only catalog, filters, listing details and pagination;
 - format nudges for new top-level posts and for edits of them;
 - the lamp as the only record of a nudge;
 - cleanup when a lamped post is edited into shape;
@@ -46,13 +47,13 @@ Out of scope, permanently:
    `src/app.js` and `test/`. A shortfall fails `npm test`. A test imports every
    `src/*.js` except the entry point, found by listing the directory, so an
    untested module counts against the gate instead of vanishing from it.
-3. The Slack app manifest turns on Socket Mode, subscribes only to the
-   `message.channels` bot event, asks for exactly the bot scopes `chat:write`,
-   `channels:history` and `reactions:write`, and turns off the Home and Messages
-   tabs. The app's name and description name no workspace.
+3. The Slack app manifest turns on Socket Mode, subscribes to the
+   `message.channels` and `app_home_opened` bot events, asks for exactly the bot scopes `chat:write`,
+   `channels:history` and `reactions:write`, and enables the interactive Home tab with Messages
+   disabled. The app's name and description name no workspace.
 4. Configuration comes only from environment variables: `SLACK_BOT_TOKEN`,
-   `SLACK_APP_TOKEN` and `SLACK_CHANNEL_ID` (required), and `BST_RULES_URL`
-   (optional). If a required variable is missing or empty, the process prints one
+   `SLACK_APP_TOKEN` and `SLACK_CHANNEL_ID` (required), and optional `BST_RULES_URL`,
+   `BST_STOREFRONT_TEAM_ID` and `BST_STOREFRONT_EXAMPLES`. If a required variable is missing or empty, the process prints one
    line to stderr naming every missing variable, never a value, and exits 1 before
    it connects to Slack.
 
@@ -77,7 +78,7 @@ Out of scope, permanently:
    newline or no-break space counts as the one whitespace character; two in a row
    do not. A token that starts inside a Slack strikeout (`~...~`) is struck and
    does not count. A post has a price iff it has at least one unstruck token. The
-   bot never parses a price into a number and never displays one.
+   posting-rule parser checks for a price without parsing its numeric value. Storefront sale cards show one asking price and preserve its currency.
 9. The title is the text before the earliest price-shaped token (struck or not)
    or strikeout. The tag words and the location group found in the window are
    removed from it, runs of spaces are collapsed, and leading and trailing
@@ -178,7 +179,7 @@ Out of scope, permanently:
     confirmed or not. After that a non-compliant edit adds no lamp and posts no
     reply, and the bot logs this once for the post. It may still look up the bot
     id and refetch the message. Cleanup is unaffected.
-27. The per-post attempt count and the cached bot user id are the bot's only
+27. The per-post attempt count and the cached bot user id are the posting handler’s only
     in-memory state. Both reset on restart. The bot writes nothing to disk.
 28. A failed Slack call, a failed start and an uncaught error are each logged as
     one line, `<what> failed: <code>`, where `<what>` is a
@@ -189,6 +190,16 @@ Out of scope, permanently:
     (`/^[A-Za-z_$][\w$]{0,63}$/`). A failed start and an uncaught error exit 1. A
     log line never carries an error message, an error object, message text or a
     token.
+
+### Storefront Home
+
+The configured workspace can browse fictional listings plus approved examples
+loaded on startup. Home opens on For sale. Selecting a filter replaces the
+member’s current Home view. The bot uses its private metadata for the next
+update and serializes in-flight changes per member. Listing details and the
+sample parser are private dialogs. Channel messages are never ingested into this
+catalog. The original seller’s asking price, when supplied for a sale example,
+appears in both the card and its details. Render a missing price as unavailable.
 
 ### Security and release
 

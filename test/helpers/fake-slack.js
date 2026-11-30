@@ -79,6 +79,9 @@ export function createFakeSlack({
   }
 
   const client = {
+    views: Object.fromEntries(["open", "push", "update", "publish"].map(name => [
+      name, method("views." + name, ({view}) => ({ok: true, view})),
+    ])),
     auth: {
       test: method("auth.test", () => ({
         ok: true,

@@ -7,6 +7,8 @@ export function readConfig(env) {
     botToken: env.SLACK_BOT_TOKEN,
     appToken: env.SLACK_APP_TOKEN,
     channelId: env.SLACK_CHANNEL_ID,
+    storefrontTeam: env.BST_STOREFRONT_TEAM_ID || null,
+    storefrontExamples: env.BST_STOREFRONT_EXAMPLES || null,
     rulesUrl: env.BST_RULES_URL || null,
   };
 }

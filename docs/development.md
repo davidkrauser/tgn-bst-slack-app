@@ -62,10 +62,11 @@ The ideas that hold it together:
 
 | File | Role |
 | --- | --- |
-| `src/app.js` | Entry point: reads the environment, starts Bolt in Socket Mode, wires `message` events, handles fatal errors. The only file that touches Bolt or `process.env`. |
+| `src/app.js` | Entry point: reads the environment, starts Bolt in Socket Mode, wires channel and Home events, handles fatal errors. The only file that touches Bolt or `process.env`. |
 | `src/config.js` | `readConfig(env)` and the "missing env var" line. |
 | `src/handlers.js` | `classifyEvent` and `createMessageHandler`: the decision tree above, the nudge cap and the cached bot id. |
 | `src/nudge.js` | Reply text, and the Slack-call sequences: `postNudge`, `fetchMessage`, `hasBotLamp`, `cleanUpNudge`, `logFailure`. |
+| `src/storefront/` | Read-only catalog, Home views and scoped interaction handlers. |
 | `src/parse.js` | The pure parser: tags, title, location, price, photos. No I/O. |
 
 ## Reading the logs
@@ -80,6 +81,8 @@ the connection.
 | --- | --- | --- |
 | `connected` | Socket Mode is up. | Normal start. |
 | `Missing env var(s): …` | A required variable is empty or unset. | Exits 1 before connecting; systemd retries every 5 s. Check `/etc/bst/env`. |
+| `storefront catalog failed: <code>` | Optional catalog could not be loaded. | Uses the bundled examples. Check the file and restart. |
+| `storefront failed: <code>` | A Home or modal operation failed. | Reopen Home or repeat the action. |
 | `start failed: <code>` | Bolt couldn't initialise or connect. | Exits 1; systemd retries every 5 s. |
 | `process failed: <code or ErrorName>` | An uncaught error or rejection. | Exits 1; restarted. This is a bug: every Slack call should be caught. |
 | `lamp add failed: <code>` | `reactions.add` failed on a nudge. | The reply is still posted. The next broken edit may nudge again. |

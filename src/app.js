@@ -3,6 +3,9 @@ import { readConfig, missingLine } from "./config.js";
 import { createMessageHandler } from "./handlers.js";
 import { logFailure } from "./nudge.js";
 
+import { catalog, loadCatalog } from "./storefront/catalog.js";
+import { registerStorefront } from "./storefront/handlers.js";
+
 const ERROR_NAME = /^[A-Za-z_$][\w$]{0,63}$/;
 
 // Anything that escapes is logged as a code only, never as the error object:
@@ -37,6 +40,16 @@ app.event(
   "message",
   createMessageHandler({ channelId: config.channelId, rulesUrl: config.rulesUrl }),
 );
+
+if (config.storefrontTeam) {
+  let items = catalog;
+  try {
+    items = loadCatalog(config.storefrontExamples);
+  } catch (err) {
+    logFailure("storefront catalog", err);
+  }
+  registerStorefront(app, config.storefrontTeam, items);
+}
 
 try {
   await app.init();

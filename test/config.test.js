@@ -16,6 +16,8 @@ test("all three set returns the values and no missing names", () => {
     appToken: "xapp-b",
     channelId: "C123",
     rulesUrl: null,
+    storefrontTeam: null,
+    storefrontExamples: null,
   });
   const withUrl = readConfig({ ...full, BST_RULES_URL: "https://example.com/r" });
   assert.deepEqual(withUrl.missing, []);
@@ -49,7 +51,7 @@ test("BST_RULES_URL empty or absent gives null", () => {
   assert.equal(readConfig(full).rulesUrl, null);
 });
 
-test("keys outside the four are ignored", () => {
+test("unknown configuration keys are ignored", () => {
   const config = readConfig({ ...full, OTHER: "x", PATH: "/bin" });
   assert.deepEqual(config.missing, []);
   assert.ok(!Object.values(config).includes("x"));

@@ -7,8 +7,8 @@ at the bottom explains it.
 ## The short version
 
 - **It has very little power.** It can read the channel it's in, post and delete its
-  *own* replies, and add or remove its *own* 🚨 reaction. That's it. Slack itself
-  stops it from doing anything else.
+  *own* replies, and add or remove its *own* 🚨 reaction. In Home it can also
+  show a member the storefront and open listing details.
 - **It doesn't keep anything.** No database, no saved files, no copies of messages.
 - **It never repeats what members write.** Its replies are made only from a fixed set
   of sentences, so nobody can trick it into posting links, @-mentions or anything
@@ -32,14 +32,21 @@ at the bottom explains it.
 - No member profiles, email addresses or member lists.
 
 The bot looks at each message as it arrives, decides whether to reply, and then
-forgets it. The only things it holds in memory are a count of how many times it has
+forgets it. For posting reminders, it holds a count of how many times it has
 replied to each post (stored against the post's timestamp, not its text) and its own
 Slack ID. Both are wiped when it restarts.
+
+Home shows a sample catalog. The operator can supply additional approved examples
+for the selected workspace. Any member who opens the app there can see them.
+Slack may load public reference photos and thumbnails when it displays a card.
+Slack keeps the filters with each member’s view. The bot briefly queues concurrent
+filter changes and writes no member input to disk.
 
 ## What the bot can do
 
 - Post replies in threads, and delete replies **it** wrote.
 - Add and remove its **own** 🚨 reaction.
+- Display the catalog and respond to filters and buttons in its Home tab.
 
 It can't delete or edit members' posts or replies, remove other people's reactions,
 invite, kick or ban anyone, or change any settings. The design rules for the

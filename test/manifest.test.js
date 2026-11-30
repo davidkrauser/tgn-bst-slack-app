@@ -11,9 +11,10 @@ test("Socket Mode is on and no request URL is configured", () => {
   assert.ok(!("request_url" in manifest.settings.event_subscriptions));
 });
 
-test("subscribes only to message.channels", () => {
+test("subscribes to channel messages and Home opens", () => {
   assert.deepStrictEqual(manifest.settings.event_subscriptions.bot_events, [
     "message.channels",
+    "app_home_opened",
   ]);
   assert.ok(!("user_events" in manifest.settings.event_subscriptions));
 });
@@ -24,8 +25,9 @@ test("requests exactly the three bot scopes and no user scopes", () => {
   assert.ok(!("user" in manifest.oauth_config.scopes));
 });
 
-test("Home and Messages tabs are off", () => {
+test("the interactive Home tab is on and Messages is off", () => {
   const { app_home } = manifest.features;
-  assert.strictEqual(app_home.home_tab_enabled, false);
+  assert.strictEqual(app_home.home_tab_enabled, true);
+  assert.deepStrictEqual(manifest.settings.interactivity, {is_enabled: true});
   assert.strictEqual(app_home.messages_tab_enabled, false);
 });

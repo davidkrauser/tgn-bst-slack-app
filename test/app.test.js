@@ -162,3 +162,10 @@ test("a successful start registers the message event, starts the app and exits 0
     for (const secret of SECRETS) assert.ok(!out.includes(secret));
   }
 });
+
+test("the enabled storefront and posting rules share one app", () => {
+  const r = runOffline("started", {BST_STOREFRONT_TEAM_ID: "T-test"});
+  assert.equal(r.status, 0);
+  assert.ok(r.stdout.includes('events:["message","app_home_opened"]'));
+  assert.equal(r.stderr, "");
+});

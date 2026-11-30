@@ -31,8 +31,17 @@ Terms used below:
 - **The bot's ability to post and delete its own messages.** Misused, it could
   spam the channel or remove other people's replies.
 
-The bot's only in-memory state is the per-post nudge counter and the cached bot
+The message handler keeps the per-post nudge counter and the cached bot
 user id. Both reset on restart. The bot writes nothing to disk.
+
+The storefront reads an operator-approved catalog at startup. It checks the
+workspace ID before handling Home events and actions. A member’s Slack view
+stores filter state. The server keeps only in-flight updates per member.
+Reference images come from a fixed catalog of public photo URLs. Slack or its
+clients may fetch those images and the placeholder from external services.
+The display does not use member images or direct users to original threads.
+The workspace restriction, exact price rendering, fallback and error logging
+are exercised by `test/storefront.test.js`.
 
 ## Trust boundaries
 
@@ -197,7 +206,7 @@ with and without injected Slack failures, targets a message the bot posted) and
 and one event subscription.
 
 **Proof:** `test/manifest.test.js` "requests exactly the three bot scopes and no
-user scopes" and "subscribes only to message.channels".
+user scopes" and "subscribes to channel messages and Home opens".
 
 **Accepted risk:** `channels:history` reads any public channel the bot is a
 member of. The bot acts only in one, and the operator should invite it only

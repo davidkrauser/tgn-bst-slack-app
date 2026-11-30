@@ -1,12 +1,12 @@
 {
   "display_information": {
     "name": "BST App",
-    "description": "Helpers for the buy/sell/trade channel. Today: a bot that replies in thread to posts that miss the posting format",
+    "description": "Browse BST Storefront in Home and get posting-format reminders in the buy/sell/trade channel.",
     "background_color": "#1a1a2e"
   },
   "features": {
     "app_home": {
-      "home_tab_enabled": false,
+      "home_tab_enabled": true,
       "messages_tab_enabled": false,
       "messages_tab_read_only_enabled": false
     },
@@ -27,10 +27,14 @@
   "settings": {
     "event_subscriptions": {
       "bot_events": [
-        "message.channels"
+        "message.channels",
+        "app_home_opened"
       ]
     },
     "socket_mode_enabled": true,
-    "token_rotation_enabled": false
+    "token_rotation_enabled": false,
+    "interactivity": {
+      "is_enabled": true
+    }
   }
 }
